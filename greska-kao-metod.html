@@ -17,8 +17,8 @@
 .story-note{font-size:19px;line-height:1.55;color:#68544b;margin:56px 0 0;padding-top:26px;border-top:1px solid #6b514150;font-style:italic}
 @media(max-width:600px){.story-note{font-size:18px}.story-banner{margin-bottom:34px}.scene-break{margin:1.4em auto}}
 /* Compact, reusable story banner and hand-drawn divider. */
-.story-banner{margin-bottom:clamp(28px,4vw,45px)}
-.story-banner img{height:auto;aspect-ratio:4/1;object-fit:cover;object-position:center 45%}
+.story-banner{width:100%;margin-bottom:clamp(28px,4vw,45px)}
+.story-banner img{height:auto;aspect-ratio:4/1;object-fit:cover;object-position:center 45%;border-radius:7px}
 /* Each story supplies its own margin illustration; the reading column stays unchanged. */
 .reading{position:relative;--margin-motif:none}
 .margin-flight{display:none}
@@ -56,7 +56,7 @@
 <svg class="margin-flight essay-motif right" aria-hidden="true" focusable="false" viewBox="0 0 200 200" style="--y:73%;--angle:-12deg;--scale:.82"><use href="#motif-book"/></svg>
 <svg class="margin-flight essay-motif left" aria-hidden="true" focusable="false" viewBox="0 0 200 200" style="--y:84%;--angle:-4deg;--scale:.74"><use href="#motif-code"/></svg>
 <svg class="margin-flight essay-motif right" aria-hidden="true" focusable="false" viewBox="0 0 200 200" style="--y:calc(100% - var(--margin-size) - 18px);--angle:-7deg;--scale:.91"><use href="#motif-nib"/></svg>
-<figure class="story-banner"><img src="greska-banner-min.webp" width="2172" height="724" alt="Nalivpero, crvena tačka, geometrijski trougao i vitičaste zagrade"></figure>
+<figure class="story-banner"><img src="greska-banner-art-science.webp" width="2172" height="724" alt="Nalivpero i beležnica, linija mastila prelazi u geometriju i grafikon"></figure>
 <p class="kicker"><span class="sr">Esej</span><span class="en" lang="en">Essay · Serbian original</span></p>
 <h1>Greška kao metod</h1><p class="byline">Nemanja Mošorinski</p>
 <p class="credit"><span class="sr">Tekst pisan za časopis <i>Umetnost pre svega</i> (UPS), povodom teme „Umetnost i nauka“.</span><span class="en" lang="en">Essay written for the arts magazine <i lang="sr-Latn">Umetnost pre svega</i> (UPS), for the “Art and Science” theme. Original text in Serbian.</span></p>
