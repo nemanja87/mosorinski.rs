@@ -123,6 +123,10 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 }
 @media(min-width:1081px){nav{gap:clamp(20px,2.4vw,42px);font-size:clamp(20px,1.6vw,28px)}}
 
+/* Consistent contact pictograms */
+.contact-icon{width:1em;height:1em;display:inline-block;vertical-align:-.13em;margin-right:.43em;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#contact .profile .contact-icon{width:1.13em;height:1.13em;margin-right:.47em;vertical-align:-.18em;color:#7c1a15}
+.story-thumb{display:block;width:100%;max-width:640px;aspect-ratio:3/1;margin:0 0 26px;object-fit:cover;border:1px solid #6b51412a}
 </style>
 </head>
 <body>
@@ -180,6 +184,7 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 <div><span class="folio">II.</span><h2><span class="sr">Priče</span><span class="en" lang="en" style="display:none">Stories</span></h2></div>
 <div class="detail">
 <div class="sr">
+<a href="visine.html" aria-label="Pročitaj Visine"><img class="story-thumb" src="visine-banner.webp" width="2172" height="724" alt="Lastavica u letu iznad planina" loading="lazy"></a>
 <h3>Visine</h3>
 <p>„Na početku je mrak, i tvrda ljuska oko mene, i toplota, i ona.“</p>
 <p>Prvi put objavljeno u zbirci <i>Meni treba nešto što ne postoji</i> (Poetika, 2026).</p>
@@ -210,9 +215,9 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 <section class="info" id="contact">
 <div><span class="folio">IV.</span><h2><span class="sr">Kontakt</span><span class="en" lang="en" style="display:none">Contact</span></h2></div>
 <div class="detail">
-<a class="textlink" href="mailto:moshorinski@gmail.com">moshorinski@gmail.com <span class="out" aria-hidden="true">↗</span></a>
-<a class="profile" href="https://www.goodreads.com/author/show/75181001.Nemanja_Mo_orinski" target="_blank" rel="noopener noreferrer">Goodreads <span class="out" aria-hidden="true">↗</span></a>
-<a class="profile" href="https://www.instagram.com/one_nemo/" target="_blank" rel="noopener noreferrer">Instagram <span class="out" aria-hidden="true">↗</span></a>
+<a class="textlink" href="mailto:moshorinski@gmail.com"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>moshorinski@gmail.com <span class="out" aria-hidden="true">↗</span></a>
+<a class="profile" href="https://www.goodreads.com/author/show/75181001.Nemanja_Mo_orinski" target="_blank" rel="noopener noreferrer"><svg class="contact-icon goodreads-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><text x="12" y="18" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="currentColor" stroke="none">g</text></svg>Goodreads <span class="out" aria-hidden="true">↗</span></a>
+<a class="profile" href="https://www.instagram.com/one_nemo/" target="_blank" rel="noopener noreferrer"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>Instagram <span class="out" aria-hidden="true">↗</span></a>
 </div>
 </section>
 </main>
