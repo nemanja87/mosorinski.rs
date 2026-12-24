@@ -16,6 +16,20 @@
 .scene-break::before,.scene-break::after{content:"";width:1.6em;height:1px;background:currentColor;opacity:.45}
 .story-note{font-size:19px;line-height:1.55;color:#68544b;margin:56px 0 0;padding-top:26px;border-top:1px solid #6b514150;font-style:italic}
 @media(max-width:600px){.story-note{font-size:18px}.story-banner{margin-bottom:34px}.scene-break{margin:1.4em auto}}
+/* Compact, reusable story banner and hand-drawn divider. */
+.story-banner{margin-bottom:clamp(28px,4vw,45px)}
+.story-banner img{height:auto;aspect-ratio:4/1;object-fit:cover;object-position:center 45%}
+.scene-break{display:flex;align-items:center;justify-content:center;margin:1.6em auto;height:34px;color:#6f201b}
+.scene-break::before,.scene-break::after{content:none}
+.scene-flourish{width:75px;height:30px;display:block}
+/* Swifts drift in the margins, never over the reading column. */
+.story{position:relative}
+@media(min-width:1180px){
+ .story::before,.story::after{content:"";position:absolute;display:block;width:200px;height:200px;background:url("visine-swifts.webp") center/contain no-repeat;pointer-events:none;opacity:.60}
+ .story::before{left:-218px;top:4rem;transform:rotate(-9deg)}
+ .story::after{right:-218px;top:25rem;transform:scaleX(-1) rotate(-10deg)}
+}
+@media print{.story::before,.story::after{display:none}.story-banner{display:none}}
 </style>
 </head>
 <body><div class="frame"><header class="site-header"><a class="wordmark" href="index.html">Nemanja Mošorinski</a><a class="back" href="index.html#my-stories"><span class="sr">← Priče</span><span class="en" lang="en">← Stories</span></a></header>
@@ -27,10 +41,10 @@
 <article class="story" lang="sr-Latn" aria-label="Visine">
 <p>Na početku je mrak, i tvrda ljuska oko mene, i toplota, i ona. Prvo čujem mamino srce, pa tek onda svoje, otkucaji su nam se uskladili. Plešu u istom ritmu. Tik tak tik tak. Ritam lome novi otkucaji, srce moje sestre skrivene u njenoj ljusci.</p>
 <p>Kada mame nema, hladno je. Nekada nas greje i tata, ali ta toplota je drugačija. Kada svi odu, tiho je i prazno. Ostaje samo mrak.</p>
-<div class="scene-break" aria-hidden="true">✦</div>
+<div class="scene-break" aria-hidden="true"><svg class="scene-flourish" viewBox="0 0 90 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 23 C4 19 11 9 24 5 C30 16 44 21 60 26 C73 30 82 21 80 11 C76 10 73 9 71 7" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <p>Srce mi lupa. Spolja čujem zvuk krckanja i pucanja.</p>
 <p>Udaram kljunom o ljusku, ali ne uspevam da pronađem izlaz. Blizu sam da odustanem. Da li dobro vidim? Mala bela tačka. Sasvim pri dnu. Krajnje daleka. Okrećem se i sada je bliže. Udaram svom snagom. Raste. Svetlo zamenjuje tamu. Napolju sestra. Prati me pogledom, kao da mi kaže konačno si tu.</p>
-<div class="scene-break" aria-hidden="true">✦</div>
+<div class="scene-break" aria-hidden="true"><svg class="scene-flourish" viewBox="0 0 90 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 23 C4 19 11 9 24 5 C30 16 44 21 60 26 C73 30 82 21 80 11 C76 10 73 9 71 7" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <p>Ispod nas suva trava i grančice. Oko nas kameni zidovi. Mračno je. Svetlost se prikrada kroz procep u steni. Mama i tata odlaze i vraćaju se. Donose hranu. Mala hrskava tela slepljena u loptice. Te loptice ceo su moj svet.</p>
 <p>Gladan sam. Ne pamtim poslednji obrok. Sve mi je hladnije. Smrzavam se. Hladan i vlažan vazduh me grli. U daljini čujem prasak, a zatim vidim i bljesak.</p>
 <p>Da li se i mojoj sestri spava? Ćuti. Ne odgovara na moja pitanja. A onda prasne opet! Kao posred špilje. Sve oko mene se trese, pomera se na jednu, pa na drugu stranu, skakuće, sve.</p>
@@ -41,18 +55,19 @@
 <p>U vazduhu sam, vetar naglo staje, a ja padam kao kamen. Neka sila, drugačija od vetra, vrti mi telo. Vidim čas nebo, čas vodu, čas stene, čas drveće. Mašem krilima, ali ništa se ne popravlja. Ne mogu da dišem. Padam pravo u reku. Vidim kamenje kroz bistru vodu. Osećam miris reke, očekujem udarac o njenu providnu površinu. Ptica koja ne ume da leti, to sam ja. Više ne mašem krilima, širim ih i čekam da me bujica odnese.</p>
 <p>Moja krila nisu mala. Taman su. Sestra leti pored mene. Vetar nas nosi. Vetar, onaj koji me je udarao o stenu, onaj koji me je oteo, vetar, ovaj koji me je spasao. Uvlači nam se između svakog pera. Pijemo kišu. Loptice hrane ne postoje, naša hrana leti, hvatamo je otvorenih kljunova.</p>
 <p>Menjamo pravac repovima, sve do vrhova visoke trave, između krošnji, kroz procepe u stenama, hvatamo dobar vetar. Vetar je nekad samo dah, kratak nalet vazduha, za kratku vožnju do sledećeg daha. Do guste vazdušne struje koja nas sporo i snažno nosi. U visine. Letimo visoko, visoko za sve koji su dole, ali za nas, koji smo gore, prenisko. Spoznajemo vetrove. Oni nemaju imena, imaju mirise i ukuse. Slanim vetrovima s mirisom zemlje uzlećemo, a onda se prepustimo struji. Iznad nas je, ne znamo šta je iznad nas, znamo samo da smo kod kuće.</p>
-<div class="scene-break" aria-hidden="true">✦</div>
+<div class="scene-break" aria-hidden="true"><svg class="scene-flourish" viewBox="0 0 90 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 23 C4 19 11 9 24 5 C30 16 44 21 60 26 C73 30 82 21 80 11 C76 10 73 9 71 7" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <p>Budim se na leđima, s jednim okom otvorenim. Budi se jedna moja polovina, jer druga nikad nije ni usnila.</p>
 <p>Ne vezujem se za jedno jato. Letim prvo s ovima, pa onda s onima. Otkrivam svet. Jedino je sestra uvek tu. Nas dvoje se gotovo ne razdvajamo. Rastemo brzo. Krila još brže. Svakog dana let je sve lakši. Ne znam kakve sam boje. Verovatno kao i svi oko mene. Perje im tamnosivo, a od vrata preko stomaka naslikana je bela linija.</p>
 <p>Mešaju mi se snovi i java. Istovremeno spavam i lovim. Ponekad sanjam oštre kandže sokola. Kidaju mi meso sa tela. Otimam se. Na kraju grli me mrak.</p>
 <p>Ponekad sanjam duboku vodu, tonem u nju. Slana je i hladna, talasa. Letim kroz nju kao kroz vazduh. Talas je moj vetar. U svitanje, kraj ognjenog sunca, sestra i ja hvatamo repove slanih vetrova koji nas nose daleko iznad oblaka. Vraćamo se brzo, otvorenih usta, za laku noć.</p>
-<div class="scene-break" aria-hidden="true">✦</div>
+<div class="scene-break" aria-hidden="true"><svg class="scene-flourish" viewBox="0 0 90 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 23 C4 19 11 9 24 5 C30 16 44 21 60 26 C73 30 82 21 80 11 C76 10 73 9 71 7" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <p>Već neko vreme letimo ka kući. Našoj drugoj kući. Mama, tata, sestra i ja. Mama nam priča o svetu koji nas čeka tamo dole. Na toplom jugu. Veliko plavo more i peščani beskraj. Uski prolazi između dvaju mora sa sitnim drvenim gnezdima koja plove po njima. Šire svoja velika bela krila i lebde po vodi. Baš kao i mi uz dobri vetar. Slano more i slani vetar. Oba bez imena.</p>
 <p>Dok oblećemo oko roditelja čujemo pesmu jata. Dozivaju nas. Žele da se pridružimo i zapevamo sa njima. To i činimo. Kružimo i pevamo. Nastaje kovitlac. Vrti mi se u glavi, ali ne stajem. Živeo život! Na momente ubrzavam, otimam se i ne predajem se bočnom vetru. Vrtlog je sve jači, izvlači mi vazduh iz tela, ne mogu da udahnem.</p>
 <p>Jato se razlilo po nebu. Sam sam. Na mene pada teška i tamna senka. Ne vidim šta je. Ne mogu da se pomerim. Srce preskače. Velikom brzinom soko leti ka meni. Zar je takva brzina moguća? Moguća je. Unosi čitavo telo u to. Dobri vetar vuče me naniže. Kao igla sam, najteža na svetu. Pre njegovih krila i kandži stiže miris. Miris slatke smrti s notom limuna. Okrećem se i letim bez osvrtanja. Kandže me ne sustižu. Izbijam na mirno nebo. Jato je tu. Niko mi se ne raduje. Ne radujem se ni ja. Želim da sam srećan, ali ne osećam sreću. Zašto? Sestra mi priča. U trenutku pre no što će me soko dohvatiti kandžama, naša majka zarila je svoje telo u njegovo. Gde je mama? Njen jak udarac izbacio je sokola iz ravnoteže, a majku povukao u vazdušni kovitlac dole ka zemlji. Bio je to poslednji put da smo je videli.</p>
+<div class="scene-break" aria-hidden="true"><svg class="scene-flourish" viewBox="0 0 90 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 23 C4 19 11 9 24 5 C30 16 44 21 60 26 C73 30 82 21 80 11 C76 10 73 9 71 7" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <p>Otac leti po svojoj pustinji samoće. Na pitanje da li je sve u redu odgovara mi da se oseća veoma dobro. Odsutan je tokom lova, leta iznad reka, pri svakom novom razgovoru. Po ognjenom suncu, u usponu ka nebu leti sve dalje. Odvaja se od ostatka jata. U zoru vraća se kasnije ka zemlji.</p>
 <p>Letimo ka jugu. Uz dugu reku usred pustinje. Sa njene desne strane pojas tropske šume, zelena trava, sa leve vreli pesak i beskrajna praznina. Jedna očeva polovina spava. Druga je odsutna, iako je budna. Sestra i ja započinjemo razgovor, ali ne dobijamo odgovore. Zatvara oba oka, zatim ih širom otvara. Gleda prvo u sestru, zatim u mene, a onda kao pero počne da pada. Pravo u reku. Niko iz jata se ne osvrće. Zagnjuri u duboku mutnu vodu. Više ga nema. Sestra i ja se osvrćemo oko sebe, prilazimo bliže reci u želji da mu pomognemo. Da ga izvučemo. Kako zaroni, tako i izroni. Ne maše krilima. Lebdi. Pogledom nam priča sve što treba da znamo. Odlazi dalje. Ka beskrajnom plavom nebu i vrelom suncu. Jato nastavlja put. Sa njima i nas dvoje.</p>
-<div class="scene-break" aria-hidden="true">✦</div>
+<div class="scene-break" aria-hidden="true"><svg class="scene-flourish" viewBox="0 0 90 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 23 C4 19 11 9 24 5 C30 16 44 21 60 26 C73 30 82 21 80 11 C76 10 73 9 71 7" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <p>Leto miriše. Na šta miriše? Na lavandu i so, na citruse i suvu zemlju. Na tropske kiše sa moga perja. Sve češće letim iznad reka. Upijam njihovu svežinu u vrelim danima. Redovno se nadmećem sa sestrom. Dajem sve od sebe da budem brži od nje. Studena voda nas hladi, a vreo vetar uzdiže. Prepuštam mu se dok lebdim iznad livada punih poljskog cveća. Polen mi se lepi za krila. Na cveću pčele u poslu. Ne lovim ih, samo posmatram. Posmatram. Divne su!</p>
 <p>Krila moje sestre većeg su raspona no moja. Lovi odlučno i precizno. Volim da je pratim. Znam da mi svako nadmetanje poklanja. Sestra predvodi jato ka jugu.</p>
 <p>U sve te mirise umešao se jedan neznani. Miris jasmina? Možda čak i pomorandže u cvatu?</p>
