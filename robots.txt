@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mosorinski.rs/sitemap.xml
