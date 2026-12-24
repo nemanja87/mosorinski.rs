@@ -22,14 +22,15 @@
 .scene-break{display:flex;align-items:center;justify-content:center;margin:1.6em auto;height:34px;color:#6f201b}
 .scene-break::before,.scene-break::after{content:none}
 .scene-flourish{width:75px;height:30px;display:block}
-/* Swifts drift in the margins, never over the reading column. */
-.story{position:relative}
+/* Each story supplies its own margin illustration; the reading column stays unchanged. */
+.reading{position:relative;--margin-motif:url("visine-swifts.webp")}
 @media(min-width:1180px){
- .story::before,.story::after{content:"";position:absolute;display:block;width:200px;height:200px;background:url("visine-swifts.webp") center/contain no-repeat;pointer-events:none;opacity:.60}
- .story::before{left:-218px;top:4rem;transform:rotate(-9deg)}
- .story::after{right:-218px;top:25rem;transform:scaleX(-1) rotate(-10deg)}
+ .reading{--margin-size:min(380px,calc((100vw - 680px)/2 - 38px))}
+ .reading::before,.reading::after{content:"";position:absolute;display:block;width:var(--margin-size);height:var(--margin-size);background:var(--margin-motif) center/contain no-repeat;pointer-events:none;opacity:.79}
+ .reading::before{left:calc(0px - var(--margin-size) - 22px);top:220px;transform:rotate(-9deg)}
+ .reading::after{right:calc(0px - var(--margin-size) - 22px);top:370px;transform:scaleX(-1) rotate(-10deg)}
 }
-@media print{.story::before,.story::after{display:none}.story-banner{display:none}}
+@media print{.reading::before,.reading::after{display:none}.story-banner{display:none}}
 </style>
 </head>
 <body><div class="frame"><header class="site-header"><a class="wordmark" href="index.html">Nemanja Mošorinski</a><a class="back" href="index.html#my-stories"><span class="sr">← Priče</span><span class="en" lang="en">← Stories</span></a></header>
