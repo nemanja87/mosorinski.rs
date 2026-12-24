@@ -127,6 +127,9 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 .contact-icon{width:1em;height:1em;display:inline-block;vertical-align:-.13em;margin-right:.43em;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none}
 #contact .profile .contact-icon{width:1.13em;height:1.13em;margin-right:.47em;vertical-align:-.18em;color:#7c1a15}
 .story-thumb{display:block;width:100%;max-width:640px;height:auto;aspect-ratio:4/1;margin:0 0 26px;object-fit:cover;object-position:center 45%;border:1px solid #6b51412a}
+/* Multiple literary posts share the same card rhythm. */
+.story-preview + .story-preview{margin-top:clamp(35px,5vw,65px);padding-top:clamp(35px,5vw,65px);border-top:1px solid #6b514140}
+.story-preview .story-category{font-size:.52em;line-height:1.2;letter-spacing:.15em;text-transform:uppercase;color:#7c1a15;margin-bottom:.65em}
 </style>
 </head>
 <body>
@@ -184,11 +187,21 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 <div><span class="folio">II.</span><h2><span class="sr">Priče</span><span class="en" lang="en" style="display:none">Stories</span></h2></div>
 <div class="detail">
 <div class="sr">
+<article class="story-preview">
 <a href="visine.html" aria-label="Pročitaj Visine"><img class="story-thumb" src="visine-banner.webp" width="2172" height="724" alt="Lastavica u letu iznad planina" loading="lazy"></a>
 <h3>Visine</h3>
 <p>„Na početku je mrak, i tvrda ljuska oko mene, i toplota, i ona.“</p>
 <p>Prvi put objavljeno u zbirci <i>Meni treba nešto što ne postoji</i> (Poetika, 2026).</p>
 <a class="textlink" href="visine.html">Pročitaj priču <span class="out" aria-hidden="true">↗</span></a>
+</article>
+<article class="story-preview">
+<a href="greska-kao-metod.html" aria-label="Pročitaj Greška kao metod"><img class="story-thumb" src="greska-banner.webp" width="2172" height="724" alt="Nalivpero, geometrijski trougao i tastatura" loading="lazy"></a>
+<p class="story-category">Esej · UPS</p>
+<h3>Greška kao metod</h3>
+<p>„U svetu nauke, a pre svega programiranja, stvari su naizgled vrlo jednostavne.“</p>
+<p>Tekst pisan za časopis <i>Umetnost pre svega</i> (UPS), na temu umetnosti i nauke.</p>
+<a class="textlink" href="greska-kao-metod.html">Pročitaj esej <span class="out" aria-hidden="true">↗</span></a>
+</article>
 </div>
 <div class="en" lang="en" style="display:none"><p>Coming soon.</p></div>
 </div>
