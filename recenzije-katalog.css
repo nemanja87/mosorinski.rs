@@ -31,3 +31,6 @@ h1,h2,p{margin:0;font-weight:400}h1{font-size:clamp(49px,8vw,105px);line-height:
 .archive .review-card .link{font-size:clamp(17px,1.65vw,22px);margin-top:0;padding-top:13px}
 @media(max-width:940px){.archive .reviews{grid-template-columns:1fr;max-width:750px}.archive .review-card .cover-preview{flex-basis:132px;width:132px}.archive .review-card h2{font-size:34px}.archive .review-card .excerpt{font-size:21px}}
 @media(max-width:550px){.archive .reviews{margin-top:20px}.archive .review-card{gap:16px;padding:24px 0}.archive .review-card .cover-preview{flex-basis:92px;width:92px;height:auto;aspect-ratio:2/3}.archive .review-card h2{font-size:27px}.archive .review-card .author{font-size:19px}.archive .review-card .excerpt{font-size:18px}.archive .review-card .rating .stars{font-size:17px}.archive .review-card .rating .rating-value{font-size:16px}.archive .review-card .link{font-size:18px}.archive .review-card .kicker{font-size:10px}}
+
+/* Eliminate the thin retailer mat on this specific portrait. */
+.archive .cover-preview .book-cover[src*="uhvati-zeca-vv"]{transform:scale(1.07);transform-origin:50% 52%}
