@@ -1,0 +1,14 @@
+/* Analytics consent — kept separate from the literary page styles. */
+.nm-privacy-panel[hidden]{display:none!important}
+.nm-privacy-panel{position:fixed;z-index:1000;bottom:max(16px,env(safe-area-inset-bottom));right:max(16px,env(safe-area-inset-right));width:min(390px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:20px;background:#fbf2e4;border:1px solid #6b5141;border-radius:8px;box-shadow:0 4px 24px #21181026;color:#211810;font:400 16px/1.45 system-ui,sans-serif;color-scheme:only light;text-align:left}
+.nm-privacy-panel h2{font:600 19px/1.25 system-ui,sans-serif!important;margin:0 0 8px!important;letter-spacing:normal!important;color:#211810!important}
+.nm-privacy-panel p{font:inherit!important;margin:0 0 12px!important;color:inherit}
+.nm-privacy-panel summary{cursor:pointer;color:#7c1a15;text-decoration:underline;text-underline-offset:3px;margin-bottom:12px}
+.nm-privacy-panel a{color:#7c1a15;text-decoration:underline;text-underline-offset:3px}
+.nm-privacy-links{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:14px!important}
+.nm-privacy-actions{display:flex;gap:10px;margin-top:8px}
+.nm-privacy-actions button{flex:1;min-height:44px;padding:8px 10px;background:transparent!important;border:1px solid #7c1a15!important;border-radius:4px;color:#7c1a15!important;font:600 15px/1.2 system-ui,sans-serif!important;cursor:pointer}
+.nm-privacy-actions button:hover{background:#7c1a1510!important}
+.nm-privacy-settings{font:inherit!important;font-size:.85em!important;color:#68544b!important;background:transparent!important;border:0!important;padding:8px!important;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.nm-privacy-panel :focus-visible,.nm-privacy-settings:focus-visible{outline:2px solid #7c1a15;outline-offset:3px}
+@media(max-width:540px){footer:has(.nm-privacy-settings){flex-wrap:wrap;gap:6px 12px}.nm-privacy-panel{padding:16px}}
