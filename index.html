@@ -157,6 +157,7 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 .story-slides.is-carousel>.story-preview.is-active{visibility:visible;pointer-events:auto}
 .story-slides.is-carousel>.story-preview[hidden]{display:none}
 @media(max-width:760px){.story-navigation{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px;flex-wrap:wrap}.story-archive-link{margin-top:0}.story-slides.is-carousel>.story-preview .story-thumb{margin-bottom:20px}}
+@media(min-width:1081px) and (max-width:1240px){nav{gap:clamp(12px,1.6vw,22px);font-size:22px}.tools{gap:16px}}
 </style>
 <link rel="stylesheet" href="/analytics.css">
 <script defer src="/analytics.js"></script>
@@ -164,7 +165,7 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 <body>
 <div id="top" class="paper" style="color:#211810!important;background-color:#fbf2e4!important;font-family:'NM Serif',Baskerville,'Times New Roman',Georgia,serif;color-scheme:only light">
 <input class="choice serbian" type="radio" name="translation" id="nm-sr" aria-label="Srpski" value="sr" checked>
-<input class="choice english" type="radio" name="translation" id="nm-en" aria-label="English" value="en">
+<input class="choice english" type="radio" name="translation" id="nm-en" aria-label="English" value="en" disabled>
 <input class="choice toggle" type="checkbox" id="nm-nav" aria-label="Meni / Menu" aria-controls="links">
 <div class="wrap">
 <header>
@@ -178,9 +179,10 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 <a href="#about"><span class="sr">O meni</span><span class="en" lang="en" style="display:none">About</span></a>
 <a href="#stories"><span class="sr">Publikacije</span><span class="en" lang="en" style="display:none">Publications</span></a>
 <a href="#my-stories"><span class="sr">Priče</span><span class="en" lang="en" style="display:none">Stories</span></a>
+<a href="/recenzije.html">Recenzije</a>
 <a href="#contact"><span class="sr">Kontakt</span><span class="en" lang="en" style="display:none">Contact</span> <svg class="out" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12.5 12.5 3.5M5.5 3.5h7v7"/></svg></a>
 </nav>
-<div class="langs" role="group" aria-label="Srpski / English">
+<div class="langs" hidden style="display:none" role="group" aria-label="Srpski / English">
 <label lang="sr-Latn" class="choose-sr" for="nm-sr">SR</label><span aria-hidden="true">/</span><label lang="en" class="choose-en" for="nm-en">EN</label>
 </div>
 <label class="menu" for="nm-nav" aria-hidden="true"></label>
@@ -291,7 +293,8 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
     toggle.checked=false;
     document.querySelectorAll('[data-story-link]').forEach(a=> a.href=en.checked?'#stories':'visine.html');
   };
-  if(new URLSearchParams(location.search).get('lang')==='en')en.checked=true;
+  // English retained for future reactivation.
+  sr.checked=true;
   sr.addEventListener('change',update);
   en.addEventListener('change',update);
   update();
