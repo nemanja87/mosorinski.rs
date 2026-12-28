@@ -158,6 +158,26 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 .story-slides.is-carousel>.story-preview[hidden]{display:none}
 @media(max-width:760px){.story-navigation{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px;flex-wrap:wrap}.story-archive-link{margin-top:0}.story-slides.is-carousel>.story-preview .story-thumb{margin-bottom:20px}}
 @media(min-width:1081px) and (max-width:1240px){nav{gap:clamp(12px,1.6vw,22px);font-size:22px}.tools{gap:16px}}
+
+/* A compact book shelf: five reviews on desktop, swipeable on smaller screens. */
+.latest-reviews{padding:clamp(38px,5vw,76px) 1.25%;border-bottom:1px solid rgba(55,31,18,.67)}
+.latest-reviews-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px 24px;margin-bottom:clamp(23px,3vw,35px)}
+.latest-reviews-heading h2{font-size:clamp(37px,4.2vw,65px);letter-spacing:-.04em;line-height:1.04}
+.latest-reviews-heading .story-archive-link{color:#7c1a15;font-size:clamp(19px,2vw,26px);margin-top:0;flex:none}
+.latest-review-shelf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(15px,2.6vw,39px)}
+.latest-review-card{min-width:0;border-top:1px solid #6b51414d;padding-top:17px}
+.latest-review-card>a{display:flex;flex-direction:column;align-items:flex-start;gap:5px;height:100%}
+.latest-review-card>a:hover h3{color:#7c1a15;text-decoration:underline;text-underline-offset:.15em}
+.latest-review-cover{display:block;overflow:hidden;width:min(100%,140px);aspect-ratio:2/3;border-radius:2px;margin-bottom:9px}
+.latest-review-cover[hidden]{display:none}
+.latest-review-cover img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.latest-review-cover img[src*="knjizare-vulkan.rs"],.latest-review-cover img[src*="knjizaraprima.rs"],.latest-review-cover img[src*="eplaneta.rs"]{object-fit:cover}
+.latest-review-cover img[src*="uhvati-zeca-vv"]{transform:scale(1.07);transform-origin:50% 52%}
+.latest-review-card h3{font-size:clamp(21px,2.05vw,31px);line-height:1.1;letter-spacing:-.02em;overflow-wrap:break-word}
+.latest-review-author{color:#68544b;font-size:clamp(17px,1.55vw,23px);line-height:1.22}
+.latest-review-rating{display:flex;align-items:center;gap:7px;color:#68544b;font-size:16px;margin-top:auto;padding-top:6px;white-space:nowrap}
+.latest-review-stars{display:inline-block;font:19px/1.2 Arial,sans-serif;letter-spacing:0;background:linear-gradient(90deg,#7c1a15 0 var(--fill),#cebfb1 var(--fill) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:760px){.latest-reviews{padding:38px 1%}.latest-reviews-heading{align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:22px}.latest-reviews-heading h2{font-size:39px}.latest-review-shelf{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:clamp(125px,43%,170px);gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:3px 4px 12px;scrollbar-width:thin;scrollbar-color:#a98a77 transparent}.latest-review-card{scroll-snap-align:start;padding-top:12px}.latest-review-cover{width:min(100%,114px)}.latest-review-card h3{font-size:23px}.latest-review-author{font-size:18px}.latest-review-stars{font-size:17px}}
 </style>
 <link rel="stylesheet" href="/analytics.css">
 <script defer src="/analytics.js"></script>
@@ -247,6 +267,15 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 <div class="en" lang="en" style="display:none"><p>Coming soon.</p></div>
 </div>
 </section>
+<section class="latest-reviews" id="latest-reviews" aria-labelledby="latest-review-title"><div class="latest-reviews-heading"><h2 id="latest-review-title">Poslednje recenzije</h2><a class="story-archive-link" href="/recenzije.html">Sve recenzije <svg class="out" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12.5 12.5 3.5M5.5 3.5h7v7"/></svg></a></div>
+<!-- First five reviews from the archive; static links remain available without JavaScript. -->
+<div class="latest-review-shelf" id="latest-review-shelf">
+<article class="latest-review-card"><a href="/recenzije/besnilo.html"><span class="latest-review-cover"><img src="https://www.knjizare-vulkan.rs/files/watermark/files/images/slike_proizvoda/thumbs_w/239801_w_1200_1200px.jpg" alt="" width="140" height="210" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.hidden=true"></span><h3>Besnilo</h3><p class="latest-review-author">Borislav Pekić</p><p class="latest-review-rating"><span class="latest-review-stars" style="--fill:100%" aria-hidden="true">★★★★★</span><span>5/5</span></p></a></article>
+<article class="latest-review-card"><a href="/recenzije/roman-o-londonu.html"><span class="latest-review-cover"><img src="https://www.knjizaraprima.rs/files/images/products/LAG130856.jpg" alt="" width="140" height="210" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.hidden=true"></span><h3>Roman o Londonu</h3><p class="latest-review-author">Miloš Crnjanski</p><p class="latest-review-rating"><span class="latest-review-stars" style="--fill:100%" aria-hidden="true">★★★★★</span><span>5/5</span></p></a></article>
+<article class="latest-review-card"><a href="/recenzije/najnormalniji-covek-na-svetu.html"><span class="latest-review-cover"><img src="https://laguna.oozmi-cdn.com/images/87cb5aff-39b5-4221-8560-a6aef402546d/Najnormalniji-covek-na-svetu-w1200.webp" alt="" width="140" height="210" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.hidden=true"></span><h3>Najnormalniji čovek na svetu</h3><p class="latest-review-author">Ivan Tokin</p><p class="latest-review-rating"><span class="latest-review-stars" style="--fill:100%" aria-hidden="true">★★★★★</span><span>5/5</span></p></a></article>
+<article class="latest-review-card"><a href="/recenzije/uhvati-zeca.html"><span class="latest-review-cover"><img src="https://eplaneta.rs/media/catalog/product/cache/b3a0f5a22a0716a4157a475ec9eda9df/u/h/uhvati-zeca-vv_3_36373.jpg" alt="" width="140" height="210" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.hidden=true"></span><h3>Uhvati zeca</h3><p class="latest-review-author">Lana Bastašić</p><p class="latest-review-rating"><span class="latest-review-stars" style="--fill:80%" aria-hidden="true">★★★★★</span><span>4/5</span></p></a></article>
+<article class="latest-review-card"><a href="/recenzije/semper-idem.html"><span class="latest-review-cover"><img src="https://www.knjizare-vulkan.rs/files/watermark/files/images/slike_proizvoda/thumbs_w/304218_w_1200_1200px.jpg" alt="" width="140" height="210" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.hidden=true"></span><h3>Semper idem</h3><p class="latest-review-author">Đorđe Lebović</p><p class="latest-review-rating"><span class="latest-review-stars" style="--fill:100%" aria-hidden="true">★★★★★</span><span>5/5</span></p></a></article>
+</div></section>
 <section class="info" id="about">
 <div><span class="folio">III.</span><h2><span class="sr">O meni</span><span class="en" lang="en" style="display:none">About</span></h2><img class="author-portrait" src="author-portrait.jpg" alt="Nemanja Mošorinski" width="700" height="566" loading="lazy"></div>
 <div class="detail">
@@ -399,5 +428,40 @@ DISCLAIMER THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, 
     DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER
     IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR
     FROM OTHER DEALINGS IN THE FONT SOFTWARE. -->
+<script>
+/* Keep the shelf synchronized with the public catalogue's newest-first order. */
+(async function(){
+  const shelf=document.getElementById('latest-review-shelf');
+  if(!shelf)return;
+  try{
+    const res=await fetch('/recenzije.html',{cache:'no-cache'});
+    if(!res.ok)return;
+    const doc=new DOMParser().parseFromString(await res.text(),'text/html');
+    const reviews=Array.from(doc.querySelectorAll('.review-card')).slice(0,5).map(card=>{
+      const link=card.querySelector('h2 a'),img=card.querySelector('img.book-cover'),rating=card.querySelector('.rating-value'),stars=card.querySelector('.stars'),author=card.querySelector('.author');
+      if(!link||!author||!rating||!stars)return null;
+      const url=new URL(link.getAttribute('href'),location.origin);
+      if(url.origin!==location.origin||!/^\/recenzije\/[a-z0-9-]+\.html$/.test(url.pathname))return null;
+      const image=img?new URL(img.getAttribute('src'),location.origin):null;
+      const fill=stars.style.getPropertyValue('--fill').trim();
+      return {href:url.pathname,title:link.textContent.trim(),author:author.textContent.trim(),rating:rating.textContent.trim(),fill:/^(?:100|[0-9]{1,2})%$/.test(fill)?fill:'0%',src:image&&image.protocol==='https:'?image.href:''};
+    }).filter(Boolean);
+    if(!reviews.length)return;
+    const existing=Array.from(shelf.querySelectorAll('.latest-review-card')).map(card=>({
+      href:card.querySelector('a').getAttribute('href'),title:card.querySelector('h3').textContent.trim(),author:card.querySelector('.latest-review-author').textContent.trim(),rating:card.querySelector('.latest-review-rating span:last-child').textContent.trim(),fill:card.querySelector('.latest-review-stars').style.getPropertyValue('--fill').trim(),src:card.querySelector('img')?.getAttribute('src')||''
+    }));
+    if(JSON.stringify(existing)===JSON.stringify(reviews)||shelf.contains(document.activeElement))return;
+    const frag=document.createDocumentFragment();
+    const create=(tag,cls,value)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(value!==undefined)el.textContent=value;return el};
+    for(const r of reviews){
+      const card=create('article','latest-review-card'),link=create('a');link.href=r.href;
+      if(r.src){const cover=create('span','latest-review-cover'),img=create('img');img.alt='';img.width=140;img.height=210;img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>cover.hidden=true,{once:true});img.src=r.src;cover.append(img);link.append(cover)}
+      const rating=create('p','latest-review-rating'),stars=create('span','latest-review-stars','★★★★★');stars.setAttribute('aria-hidden','true');stars.style.setProperty('--fill',r.fill);rating.append(stars,create('span','',r.rating));
+      link.append(create('h3','',r.title),create('p','latest-review-author',r.author),rating);card.append(link);frag.append(card);
+    }
+    shelf.replaceChildren(frag);
+  }catch(_){/* Leave the static cards if the catalogue is unavailable. */}
+})();
+</script>
 </body>
 </html>
