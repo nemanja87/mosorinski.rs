@@ -2,7 +2,7 @@
 layout: null
 permalink: /feed.xml
 ---
-<?xml version="1.0" encoding="UTF-8"?>
+{%- capture rss_document -%}<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Nemanja Mošorinski — Priče i eseji</title>
@@ -23,3 +23,9 @@ permalink: /feed.xml
     {% endfor %}
   </channel>
 </rss>
+{%- endcapture -%}
+{%- assign rss_ascii = rss_document -%}
+{%- for entity in site.data.rss_entities -%}
+  {%- assign rss_ascii = rss_ascii | replace: entity.character, entity.reference -%}
+{%- endfor -%}
+{{- rss_ascii | strip -}}
