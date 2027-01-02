@@ -1,6 +1,10 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="sr-Latn">
 <head>
+<link rel="alternate" type="application/rss+xml" title="Priče i eseji — Nemanja Mošorinski" href="https://mosorinski.rs/feed.xml">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fbf2e4">
@@ -246,22 +250,16 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;padding:20px 0;backgr
 <div class="sr">
 <!-- Prvih pet najnovijih tekstova; kompletna arhiva je price.html. -->
 <div id="story-slides" class="story-slides" role="region" aria-labelledby="story-heading">
+{% for story in site.data.stories limit:5 %}
 <article class="story-preview">
-<a href="visine.html" aria-label="Pročitaj Visine"><img class="story-thumb" src="visine-banner.webp" width="2172" height="724" alt="Lastavica u letu iznad planina" loading="lazy"></a>
-<p class="story-category">Kratka priča</p>
-<h3>Visine</h3>
-<p class="story-quote">Spoznajemo vetrove. Oni nemaju imena, imaju mirise i ukuse…</p>
-<p>Prvi put objavljeno u zbirci <i>Meni treba nešto što ne postoji</i> (Poetika, 2026).</p>
-<a class="textlink" href="visine.html">Pročitaj priču <svg class="out" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12.5 12.5 3.5M5.5 3.5h7v7"/></svg></a>
+<a href="{{ story.path | escape }}" aria-label="{{ story.aria_label | escape }}"><img class="story-thumb" src="{{ story.image | escape }}" width="{{ story.width }}" height="{{ story.height }}" alt="{{ story.alt | escape }}" loading="lazy"></a>
+<p class="story-category">{{ story.category | escape }}</p>
+<h3>{{ story.title | escape }}</h3>
+<p class="story-quote">{{ story.quote | escape }}</p>
+<p>{{ story.context_html }}</p>
+<a class="textlink" href="{{ story.path | escape }}">{{ story.read_label | escape }} <svg class="out" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12.5 12.5 3.5M5.5 3.5h7v7"/></svg></a>
 </article>
-<article class="story-preview">
-<a href="greska-kao-metod.html" aria-label="Pročitaj Greška kao metod"><img class="story-thumb" src="greska-banner-art-science.webp" width="2172" height="724" alt="Nalivpero i beležnica, linija mastila prelazi u geometriju i grafikon" loading="lazy"></a>
-<p class="story-category">Esej · UPS</p>
-<h3>Greška kao metod</h3>
-<p class="story-quote">U svetu nauke, a pre svega programiranja, stvari su naizgled vrlo jednostavne…</p>
-<p>Tekst pisan za časopis <i>Umetnost pre svega</i> (UPS), na temu umetnosti i nauke.</p>
-<a class="textlink" href="greska-kao-metod.html">Pročitaj esej <svg class="out" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12.5 12.5 3.5M5.5 3.5h7v7"/></svg></a>
-</article>
+{% endfor %}
 </div>
 </div>
 <div class="en" lang="en" style="display:none"><p>Coming soon.</p></div>

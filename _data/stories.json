@@ -1,0 +1,30 @@
+[
+  {
+    "path": "visine.html",
+    "aria_label": "Pročitaj Visine",
+    "image": "visine-banner.webp",
+    "width": 2172,
+    "height": 724,
+    "alt": "Lastavica u letu iznad planina",
+    "category": "Kratka priča",
+    "title": "Visine",
+    "quote": "Spoznajemo vetrove. Oni nemaju imena, imaju mirise i ukuse…",
+    "context_html": "Prvi put objavljeno u zbirci <i>Meni treba nešto što ne postoji</i> (Poetika, 2026).",
+    "read_label": "Pročitaj priču",
+    "published_rfc822": "Thu, 24 Dec 2026 00:00:00 +0100"
+  },
+  {
+    "path": "greska-kao-metod.html",
+    "aria_label": "Pročitaj Greška kao metod",
+    "image": "greska-banner-art-science.webp",
+    "width": 2172,
+    "height": 724,
+    "alt": "Nalivpero i beležnica, linija mastila prelazi u geometriju i grafikon",
+    "category": "Esej · UPS",
+    "title": "Greška kao metod",
+    "quote": "U svetu nauke, a pre svega programiranja, stvari su naizgled vrlo jednostavne…",
+    "context_html": "Tekst pisan za časopis <i>Umetnost pre svega</i> (UPS), na temu umetnosti i nauke.",
+    "read_label": "Pročitaj esej",
+    "published_rfc822": "Thu, 24 Dec 2026 00:00:00 +0100"
+  }
+]
